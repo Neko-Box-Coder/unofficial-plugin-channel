@@ -96,6 +96,7 @@ For example,
 | [llm] (Yes) | Integrates Simon Willison's LLM CLI with the Micro editor. This plugin allows you to leverage Large Language Models directly within Micro for text generation, modification, and custom-defined tasks through templates. | ![Linux] ![Windows] ![macOS] | [llm_] |
 | [markdown_autocomplete] (Yes) | Basic Autocomplete for Markdown files. | ![Linux] ![Windows] ![macOS] | |
 | [manager] (No, upstream gone) | Provides a way to manage linters, formatters, commands, keybindings, settings, plugins. | ![Linux] ![macOS] | [fzf], unknown... |
+| [md_tasks] (Yes) | GFM task list helpers: smart list continuation/indent/outdent/join, configurable task toggling, @done timestamps, grouped undo, wiki links. | ![Linux] ![Windows] ![macOS] | |
 | [mdtree] (Yes) | A plugin for the micro text editor to add sidebar for jumpring and viewing TOC of markdown files. | ![Linux] ![Windows] ![macOS] | |
 | [MicroOmni] (Yes) | A swiss army knife plugin that super charges ⚡️ your micro text editor with fuzzy search, diffs, etc. | ![Linux] ![Windows] ![macOS] | [fzf], [bat], [ripgrep], [diff on windows] |
 | [microwiki] (Yes) | Like vimwiki but for micro. | ![Linux] ![Windows] ![macOS] | |
@@ -175,6 +176,7 @@ For example,
 [llm]: https://github.com/shamanicvocalarts/llm-micro
 [markdown_autocomplete]: https://github.com/dalekirkwood/markdown-autocomplete
 [manager]: https://codeberg.org/micro-plugins/manager
+[md_tasks]: https://github.com/dmytrovoytko/md_tasks
 [mdtree]: https://notabug.org/dustdfg/micro-mdtree
 [MicroOmni]: https://github.com/Neko-Box-Coder/MicroOmni
 [microwiki]: https://github.com/obedm503/microwiki

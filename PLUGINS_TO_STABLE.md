@@ -18,3 +18,4 @@ Put the name of the plugin as a list item here, So like
 - vscode-default-dark-theme
 - sortlines
 - formatdocument
+- md_tasks
