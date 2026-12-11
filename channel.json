@@ -71,6 +71,8 @@
     "https://raw.githubusercontent.com/Neko-Box-Coder/unofficial-plugin-channel/main/plugins/manager.json",
     //markdown_autocomplete
     "https://raw.githubusercontent.com/dalekirkwood/markdown-autocomplete/main/repo.json",
+    //md_tasks
+    "https://raw.githubusercontent.com/dmytrovoytko/md_tasks/refs/heads/main/repo.json",
     //mdtree
     "https://github.com/Neko-Box-Coder/unofficial-plugin-channel/raw/refs/heads/stable/plugins/mdtree.json",
     //MicroOmni
